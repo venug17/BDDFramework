@@ -1,0 +1,3 @@
+org\stepDefinition\LoginPageStepDef.class
+org\runner\testRunner.class
+org\stepDefinition\AccountPageStepDef.class

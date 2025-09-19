@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite >
+<suite name="Cucumber Parallel Suite" verbose="1" parallel="classes" thread-count="5">
+    <test name="Login Tests">
+        <classes>
+            <class name="org.runner.testRunner"/>
+        </classes>
+    </test>
+</suite>
